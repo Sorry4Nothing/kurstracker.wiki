@@ -9,15 +9,15 @@ Der Kurstracker zeigt jeder Leiterin und jedem Leiter, welche Kurse sie schon be
 
 ## Überblick
 
-| | Seite | Inhalt |
-|---|---|---|
-| 🧭 | [[Funktionen]] | Ausbildungsbaum, Profil, Stufenleiter-Planer |
-| 🏗️ | [[Architektur]] | Aufbau von Server und Oberfläche |
-| 🔌 | [[API]] | alle Endpunkte mit Rechten |
-| 🔐 | [[Cevi-DB-Anbindung]] | Vorbereitungsmodus und Umstellung auf Live |
-| 🛠️ | [[Entwicklung]] | Setup, Konfiguration, Tests |
-| 🌿 | [[Git-Workflow]] | Branches, Issues, Pull Requests |
-| 🗺️ | [[Roadmap]] | Meilensteine und Arbeitspakete |
+| Seite | Inhalt |
+|---|---|
+| [[Funktionen]] | Ausbildungsbaum, Profil, Stufenleiter-Planer |
+| [[Architektur]] | Aufbau von Server und Oberfläche |
+| [[API]] | alle Endpunkte mit Rechten |
+| [[Cevi-DB-Anbindung]] | Vorbereitungsmodus und Umstellung auf Live |
+| [[Entwicklung]] | Setup, Konfiguration, Tests |
+| [[Git-Workflow]] | Branches, Issues, Pull Requests |
+| [[Roadmap]] | Meilensteine und Arbeitspakete |
 
 ## Links
 
