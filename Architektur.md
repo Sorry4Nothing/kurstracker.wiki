@@ -46,4 +46,4 @@ Styles liegen in `public/css/`: `variables.css` (Farben und Tokens je Theme), `l
 
 ## Datenhaltung
 
-Heute ohne Datenbank: Kursdaten kommen aus `courseTreeData.js`, Personendaten aus der Cevi-DB (bzw. Testdaten), Nominierungen nur aus dem Arbeitsspeicher. Eine dauerhafte Speicherung ist geplant (#8).
+Heute ohne Datenbank: Kursdaten kommen aus `courseTreeData.js`, Personendaten aus der Cevi-DB (bzw. Testdaten), Nominierungen nur im Arbeitsspeicher. Das ist so gewollt: Der Planer zeigt eine aktuelle Übersicht, Personendaten werden nicht dauerhaft gespeichert.

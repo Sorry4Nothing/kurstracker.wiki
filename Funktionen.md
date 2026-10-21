@@ -30,7 +30,7 @@ Nur für Rollen mit Planungsrecht: Abteilungsleitung, Stufenleitung, Kader, Kurs
 - Kursvorschläge (Nominierungen) mit Saison und Notiz erfassen
 - **J+S-Früherkennung:** läuft eine J+S-Leiteranerkennung in den nächsten 12 Monaten ab, schlägt der Planer das passende Fortbildungsmodul vor (ab 6 Monaten als „dringend“)
 
-Heute arbeitet der Planer noch mit einer Demo-Gruppe, und Nominierungen gehen bei einem Neustart verloren. Beides ist für v1.0 geplant, siehe [[Roadmap]].
+Der Planer zeigt eine aktuelle Übersicht; Nominierungen werden bewusst nicht dauerhaft gespeichert. Heute arbeitet er noch mit einer Demo-Gruppe, echte Gruppendaten aus der Cevi-DB sind für v1.0 geplant (#10), siehe [[Roadmap]].
 
 ## Darstellung
 
