@@ -10,7 +10,7 @@ gantt
   section v1.0
   Cevi Corporate Design (#3)        :2026-10-20, 2026-10-31
   J+S-Status-Fehler (#5)            :2026-10-27, 2026-10-31
-  Nominierungs-Workflow (#9)        :2026-11-09, 2026-11-27
+  Planer-Übersicht (#9)             :2026-11-09, 2026-11-27
   CSRF und Rate Limiting (#18)      :2026-11-23, 2026-11-27
   Hosting und Deployment (#12)      :2026-11-30, 2026-12-11
   Cevi-DB-Anmeldung (#4)            :2026-11-16, 2026-12-18
@@ -30,7 +30,7 @@ Alles bis zum Live-Betrieb mit der Cevi-DB.
 |---|---|
 | #3 | Oberfläche im Cevi Corporate Design |
 | #5 | Abgelaufener J+S-Status zeigt „in ca. -1 Monaten“ (Fehler) |
-| #9 | Nominierungs-Workflow für die Stufenleitung |
+| #9 | Planer-Übersicht: wer für welchen Kurs vorgeschlagen ist |
 | #18 | Schutz gegen CSRF und zu viele Anfragen |
 | #12 | Hosting, Domain und automatisches Deployment |
 | #4 | Anmeldung über die Cevi-DB (OAuth live) |
