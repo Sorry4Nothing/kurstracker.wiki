@@ -1,6 +1,25 @@
 # Roadmap
 
-Aktueller Plan; massgebend ist das Board: https://github.com/users/Sorry4Nothing/projects/3
+> [!TIP]
+> Massgebend ist das Board: https://github.com/users/Sorry4Nothing/projects/3. Diese Seite zeigt den Plan vom 21.10.2026.
+
+```mermaid
+gantt
+  dateFormat YYYY-MM-DD
+  axisFormat %d.%m.
+  section v1.0
+  Cevi Corporate Design (#3)        :2026-10-20, 2026-10-31
+  J+S-Status-Fehler (#5)            :2026-10-27, 2026-10-31
+  Nominierungen speichern (#8)      :2026-11-02, 2026-11-13
+  Nominierungs-Workflow (#9)        :2026-11-09, 2026-11-27
+  Hosting und Deployment (#12)      :2026-11-30, 2026-12-11
+  Cevi-DB-Anmeldung (#4)            :2026-11-16, 2026-12-18
+  Datenschutz (#13)                 :2026-12-07, 2026-12-18
+  Echte Gruppendaten (#10)          :2027-01-04, 2027-01-22
+  Kurskatalog mit Terminen (#11)    :2027-01-11, 2027-01-22
+  section v1.1
+  J+S-Erinnerungen (#14)            :2027-02-01, 2027-02-26
+```
 
 ## v1.0 · bis 22.01.2027
 

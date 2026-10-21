@@ -2,6 +2,18 @@
 
 Node.js (ab v20) mit Express auf dem Server, eine Oberfläche aus reinem JavaScript (ES-Module) ohne Build-Schritt.
 
+```mermaid
+flowchart LR
+  B[Browser<br>public/js] -->|/api| A[app.js<br>Routen, Sessions, Rechte]
+  A --> T[courseTreeEngine<br>Ausbildungsbaum]
+  A --> P[stufenleiterPlanningEngine<br>Planer, J+S-Früherkennung]
+  T --> D[(courseTreeData<br>Kurskatalog)]
+  P --> T
+  A --> C[ceviDbService]
+  C -->|OAuth, JSON:API| H[(Cevi-DB<br>Hitobito)]
+  C -.->|Vorbereitungsmodus| M[(Testdaten)]
+```
+
 ## Server (`src/`)
 
 | Datei | Aufgabe |
